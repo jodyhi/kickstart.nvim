@@ -971,6 +971,12 @@ do
   --
   --  Uncomment the following line and add your plugins to `lua/custom/plugins/*.lua` to get going.
   -- require 'custom.plugins'
+
+  -- session manager
+  vim.o.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+  vim.pack.add { { src = gh 'rmagatti/auto-session', version = 'main' } }
+  require("auto-session").setup({})
+
 end
 
 -- The line beneath this is called `modeline`. See `:help modeline`
